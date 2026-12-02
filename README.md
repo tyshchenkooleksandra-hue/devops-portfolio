@@ -41,7 +41,7 @@
 | [Лаб. 2](lab-02/) | Командна робота з Git · [довідник](handbook/) | ✅ |
 | [Лаб. 3](lab-03/) | Власний DevOps-інструментарій | ✅ |
 | [Лаб. 4](lab-04/) | Застосунок і безперервна інтеграція · [API](https://github.com/tyshchenkooleksandra-hue/wishlist-api) · [UI](https://github.com/tyshchenkooleksandra-hue/wishlist-ui) | ✅ |
-| [Лаб. 5](lab-05/) | Контейнеризація | ⏳ |
+| [Лаб. 5](lab-05/) | Контейнеризація · [API](https://github.com/tyshchenkooleksandra-hue/wishlist-api/pkgs/container/wishlist-api) · [UI](https://github.com/tyshchenkooleksandra-hue/wishlist-ui/pkgs/container/wishlist-ui) | ✅ |
 | [Лаб. 6](lab-06/) | Розподілений деплой на PaaS | ⏳ |
 | [Лаб. 7](lab-07/) | Оркестрація контейнерів | ⏳ |
 | [Лаб. 8](lab-08/) | Інфраструктура як код | ⏳ |

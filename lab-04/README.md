@@ -27,12 +27,14 @@
 
 Потрібні: Git, Docker із Compose v2, Python 3.11 ([uv](https://docs.astral.sh/uv/) поставить його сам), Node.js 24. Команди для PowerShell на Windows. На Linux/macOS замість `Copy-Item` — `cp`, замість `.venv\Scripts\python` — `.venv/bin/python`.
 
+Клонуємо тег `lab-04` — стан репозиторіїв на момент цієї роботи (у Лаб. 5 стек переїхав у контейнери, порт Postgres назовні більше не відкритий).
+
 Python саме **3.11**: закріплений `psycopg2-binary==2.9.7` не має готових збірок для новіших версій.
 
 ### 1. Бекенд
 
 ```bash
-git clone https://github.com/tyshchenkooleksandra-hue/wishlist-api.git
+git clone --branch lab-04 https://github.com/tyshchenkooleksandra-hue/wishlist-api.git
 cd wishlist-api
 docker compose up -d postgres redis
 uv venv --python 3.11 .venv
@@ -49,7 +51,7 @@ Copy-Item .env.example .env
 ### 2. Фронтенд (у новому терміналі)
 
 ```bash
-git clone https://github.com/tyshchenkooleksandra-hue/wishlist-ui.git
+git clone --branch lab-04 https://github.com/tyshchenkooleksandra-hue/wishlist-ui.git
 cd wishlist-ui
 npm ci
 Copy-Item .env.example .env
